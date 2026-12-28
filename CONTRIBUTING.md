@@ -4,7 +4,7 @@ Vale para todos os repositórios da organização que não tenham guia próprio.
 
 ## Fluxo
 
-1. Toda mudança começa por uma issue, aberta pelos formulários (bug, funcionalidade, demanda com spec, infraestrutura, achado de auditoria).
+1. Toda mudança começa por uma issue, aberta pelos modelos (bug, funcionalidade, demanda, infraestrutura, achado de auditoria).
 2. Crie a branch a partir da `main` atualizada.
 3. Abra a pull request para a `main`, preenchendo o template e a barra lateral.
 4. A `main` é a única fonte da verdade. Ambientes como homologação recebem a mudança para teste, mas nunca são promovidos de volta para a `main`.

@@ -4,10 +4,8 @@ Arquivos de comunidade padrão da organização. O GitHub aplica cada arquivo da
 
 | Arquivo | Efeito |
 |---|---|
-| `.github/PULL_REQUEST_TEMPLATE.md` | Template padrão de pull request |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Formulário "Bug" |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Formulário "Funcionalidade" |
-| `.github/ISSUE_TEMPLATE/demanda.yml` | Formulário "Demanda com spec" |
 | `.github/ISSUE_TEMPLATE/test_list.yml` | Formulário "Mudança com lista de testes" |
 | `.github/ISSUE_TEMPLATE/infra.yml` | Formulário "Tarefa de infraestrutura" |
 | `.github/ISSUE_TEMPLATE/postmortem.yml` | Formulário "Postmortem" |

@@ -8,7 +8,7 @@ body:
       value: |
         > [!IMPORTANT]
         > Barra lateral: Assignees, Labels (`enhancement` e `priority:*`), Milestone e issues relacionadas.
-        > Para demanda com especificação completa, use o formulário **Demanda com spec**.
+        > Para demanda com especificação completa, use o modelo **Demanda**.
 
   - type: input
     id: repository
